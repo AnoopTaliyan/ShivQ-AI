@@ -2,7 +2,7 @@
 
 > An AI companion that chats in Hinglish, remembers context, understands emotion, and keeps learning from the people who talk to it.
 
-**🔗 Live demo:** [Try ShivQ](#) &nbsp;|&nbsp; **👤 Built by:** [Anoop Kumar](https://github.com/AnoopTaliyan)
+**🔗 Live demo:** [Try ShivQ](https://huggingface.co/spaces/anooptaliyan/ShivQ) &nbsp;|&nbsp; **👤 Built by:** [Anoop Kumar](https://github.com/AnoopTaliyan)
 
 > ⚠️ This is a showcase repository. The core model, training data and backend are kept private.
 
@@ -22,11 +22,11 @@
 
 ## 🖼️ Screenshots
 
-| Chat | Voice Call | Roast Mode |
-|------|------------|------------|
-| ![chat](screenshots/chat.png) | ![call](screenshots/call.png) | ![roast](screenshots/roast.png) |
+| Voice Call | Roast Mode |
+|------------|------------|
+| ![call](screenshots/call.png) | ![roast](screenshots/roast.png) |
 
-🎥 **Demo video:** [Watch the 1-minute demo](#)
+🎥 **Demo video:** coming soon
 
 ---
 
